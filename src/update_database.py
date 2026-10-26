@@ -15,7 +15,7 @@ log = logging.getLogger("update")
 
 def match_films(conn, tmdb: TMDb, now_iso: str):
     rows = conn.execute(
-        """SELECT s.film_title, MAX(s.year_hint) AS y
+        """SELECT s.film_title, MAX(s.year_hint) AS y, MAX(s.original_title) AS alt
            FROM screenings s LEFT JOIN film_map f ON f.film_title = s.film_title
            WHERE f.film_title IS NULL OR f.status != 'matched'
            GROUP BY s.film_title"""
@@ -23,7 +23,7 @@ def match_films(conn, tmdb: TMDb, now_iso: str):
     for row in rows:
         title = row["film_title"]
         try:
-            tmdb_id, score = tmdb.best_match(title, row["y"])
+            tmdb_id, score = tmdb.best_match(title, row["y"], row["alt"])
             if tmdb_id:
                 db.upsert_movie(conn, tmdb.details(tmdb_id), now_iso)
                 db.set_film_map(conn, title, tmdb_id, score, "matched", now_iso)
