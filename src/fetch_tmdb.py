@@ -45,14 +45,18 @@ class TMDb:
             return r.json()
         raise RuntimeError("TMDb: Rate-Limit")
 
-    def best_match(self, title: str, year_hint: int | None = None):
+    def best_match(self, title: str, year_hint: int | None = None, alt_title: str | None = None):
         """Gibt (tmdb_id | None, bester_score) zurück."""
+        names = [n for n in (title, alt_title) if n]
+        queries = [(title, "de-DE"), (title, "en-US")]
+        if alt_title:
+            queries.append((alt_title, "en-US"))
         best_id, best_score = None, 0.0
-        for lang in ("de-DE", "en-US"):
-            data = self._get("/search/movie", query=title, language=lang, include_adult="false")
+        for q, lang in queries:
+            data = self._get("/search/movie", query=q, language=lang, include_adult="false")
             for r in data.get("results", [])[:10]:
-                sim = max(similarity(title, r.get("title") or ""),
-                          similarity(title, r.get("original_title") or ""))
+                sim = max(similarity(n, c) for n in names
+                          for c in (r.get("title") or "", r.get("original_title") or ""))
                 score = sim
                 year = (r.get("release_date") or "")[:4]
                 if year_hint and year.isdigit():
