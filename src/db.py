@@ -21,9 +21,11 @@ CREATE TABLE IF NOT EXISTS screenings (
     cinema_id   INTEGER NOT NULL REFERENCES cinemas(cinema_id),
     film_title  TEXT NOT NULL,
     year_hint   INTEGER,
-    auditorium  TEXT,
+    original_title TEXT,
+    movie_url   TEXT,
+    start_time  TEXT,               -- Beginn der Vorstellung (ISO)
     language    TEXT,
-    age_rating  TEXT,
+    video_format TEXT,
     is_3d       INTEGER NOT NULL DEFAULT 0,
     is_4dx      INTEGER NOT NULL DEFAULT 0
 );
@@ -86,7 +88,19 @@ def connect(path=None):
     conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row
     conn.executescript(SCHEMA)
+    _migrate(conn)
     return conn
+
+
+def _migrate(conn):
+    """Spalten nachrüsten, falls die DB mit einer älteren Version angelegt wurde."""
+    have = {r[1] for r in conn.execute("PRAGMA table_info(screenings)")}
+    for col, typ in (("original_title", "TEXT"), ("movie_url", "TEXT"), ("start_time", "TEXT"),
+                     ("video_format", "TEXT"), ("language", "TEXT"),
+                     ("is_3d", "INTEGER NOT NULL DEFAULT 0"), ("is_4dx", "INTEGER NOT NULL DEFAULT 0")):
+        if col not in have:
+            conn.execute(f"ALTER TABLE screenings ADD COLUMN {col} {typ}")
+    conn.commit()
 
 
 def _cinema_id(conn, name, address):
@@ -106,10 +120,12 @@ def replace_screenings(conn, scrape_date, show_date, source, screenings):
         cid = _cinema_id(conn, s.cinema, s.address)
         conn.execute(
             """INSERT INTO screenings (scrape_date, show_date, source, cinema_id, film_title,
-               year_hint, auditorium, language, age_rating, is_3d, is_4dx)
-               VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
+               year_hint, original_title, movie_url, start_time, language, video_format,
+               is_3d, is_4dx)
+               VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)""",
             (scrape_date, show_date, source, cid, s.film_title, s.year_hint,
-             s.auditorium, s.language, s.age_rating, int(s.is_3d), int(s.is_4dx)),
+             s.original_title, s.movie_url, s.start_time, s.language, s.video_format,
+             int(s.is_3d), int(s.is_4dx)),
         )
     conn.commit()
     return len(screenings)
