@@ -15,3 +15,66 @@
 2026-10-26 09:01:12,423 WARNING 0 Vorstellungen gefunden für Winterthur 2026-11-02 – Seitenstruktur geändert?
 2026-10-26 09:01:12,423 INFO Winterthur 2026-11-02: 0 Vorstellungen
 2026-10-26 09:01:15,426 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 0 Vorstellungen, 0/0 Filme zugeordnet
+2026-10-26 09:21:55,587 INFO Winterthur 2026-10-26: 62 Vorstellungen
+2026-10-26 09:21:59,013 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-YjyR6TCodTx
+2026-10-26 09:21:59,016 INFO Winterthur 2026-10-27: 57 Vorstellungen
+2026-10-26 09:22:02,443 INFO Winterthur 2026-10-28: 67 Vorstellungen
+2026-10-26 09:22:05,810 INFO Winterthur 2026-10-29: 4 Vorstellungen
+2026-10-26 09:22:09,207 INFO Winterthur 2026-10-30: 5 Vorstellungen
+2026-10-26 09:22:12,556 INFO Winterthur 2026-10-31: 11 Vorstellungen
+2026-10-26 09:22:15,923 INFO Winterthur 2026-11-01: 5 Vorstellungen
+2026-10-26 09:22:19,303 INFO Winterthur 2026-11-02: 2 Vorstellungen
+2026-10-26 09:22:22,477 INFO Zugeordnet: 111 - Echoes from Halifax                -> TMDb 1360609 (1.00)
+2026-10-26 09:22:22,549 INFO Zugeordnet: A Nightmare on Elm Street                -> TMDb 377 (1.00)
+2026-10-26 09:22:22,643 INFO Zugeordnet: Alte Liebe                               -> TMDb 1477576 (1.00)
+2026-10-26 09:22:22,729 INFO Zugeordnet: Anders Anders - Was uns verbindet        -> TMDb 1604469 (1.00)
+2026-10-26 09:22:22,804 INFO Zugeordnet: Bibi Blocksberg - Die total verhexte Zeitreise -> TMDb 1492574 (1.00)
+2026-10-26 09:22:22,883 WARNING NICHT zugeordnet: Bts World Tour 'arirang' in São Paulo: Live Viewing (bester Score 0.00)
+2026-10-26 09:22:22,961 INFO Zugeordnet: Clayface                                 -> TMDb 1400940 (1.00)
+2026-10-26 09:22:23,036 INFO Zugeordnet: Das geträumte Abenteuer                  -> TMDb 1013822 (1.00)
+2026-10-26 09:22:23,119 INFO Zugeordnet: Das gewisse Etwas                        -> TMDb 1553672 (1.00)
+2026-10-26 09:22:23,210 INFO Zugeordnet: Das unendliche Jetzt                     -> TMDb 1770967 (1.00)
+2026-10-26 09:22:23,294 INFO Zugeordnet: Deliverance                              -> TMDb 10669 (1.00)
+2026-10-26 09:22:23,370 INFO Zugeordnet: Der perfekte Urlaub                      -> TMDb 1525072 (1.00)
+2026-10-26 09:22:23,460 INFO Zugeordnet: Die Herbstzeitlosen                      -> TMDb 30253 (1.00)
+2026-10-26 09:22:23,538 INFO Zugeordnet: Die rote Zora                            -> TMDb 5701 (1.00)
+2026-10-26 09:22:23,946 INFO Zugeordnet: Dua                                      -> TMDb 1472825 (1.00)
+2026-10-26 09:22:24,025 INFO Zugeordnet: Emil und die Detektive                   -> TMDb 1426805 (1.00)
+2026-10-26 09:22:24,108 INFO Zugeordnet: First Days                               -> TMDb 1600181 (1.00)
+2026-10-26 09:22:24,247 INFO Zugeordnet: Flies - Moscas                           -> TMDb 1437703 (0.77)
+2026-10-26 09:22:24,320 INFO Zugeordnet: Forgotten Island                         -> TMDb 1465063 (1.00)
+2026-10-26 09:22:24,409 INFO Zugeordnet: Frank & Louis                            -> TMDb 1596287 (1.00)
+2026-10-26 09:22:24,486 INFO Zugeordnet: Ghostbusters                             -> TMDb 620 (1.00)
+2026-10-26 09:22:24,568 INFO Zugeordnet: Gioia mia                                -> TMDb 1510325 (1.00)
+2026-10-26 09:22:24,644 INFO Zugeordnet: Halloween                                -> TMDb 948 (1.00)
+2026-10-26 09:22:24,721 INFO Zugeordnet: Heart of the Beast                       -> TMDb 1263337 (1.00)
+2026-10-26 09:22:24,813 INFO Zugeordnet: Imagine Peace                            -> TMDb 1604464 (1.00)
+2026-10-26 09:22:24,889 INFO Zugeordnet: Minions & Monsters                       -> TMDb 1315772 (1.00)
+2026-10-26 09:22:25,297 INFO Zugeordnet: Naza                                     -> TMDb 1755291 (1.00)
+2026-10-26 09:22:25,375 INFO Zugeordnet: Obsession                                -> TMDb 1339713 (1.00)
+2026-10-26 09:22:25,448 INFO Zugeordnet: Other Mommy                              -> TMDb 1400837 (1.00)
+2026-10-26 09:22:25,527 INFO Zugeordnet: PAW Patrol: The Dino Movie               -> TMDb 1185806 (1.00)
+2026-10-26 09:22:25,606 INFO Zugeordnet: Poltergeist                              -> TMDb 609 (1.00)
+2026-10-26 09:22:25,692 INFO Zugeordnet: Practical Magic 2                        -> TMDb 1302904 (1.00)
+2026-10-26 09:22:25,766 INFO Zugeordnet: Resident Evil                            -> TMDb 1423191 (1.00)
+2026-10-26 09:22:25,845 INFO Zugeordnet: Same Sun - Mit dem Fahrrad durch Afrika  -> TMDb 1650016 (1.00)
+2026-10-26 09:22:25,941 INFO Zugeordnet: Scream                                   -> TMDb 4232 (1.00)
+2026-10-26 09:22:26,028 INFO Zugeordnet: Sense and Sensibility                    -> TMDb 1503762 (1.00)
+2026-10-26 09:22:26,102 INFO Zugeordnet: Shaun the Sheep: The Beast of Mossy Bottom -> TMDb 1477104 (1.00)
+2026-10-26 09:22:26,177 INFO Zugeordnet: Spider-Man: Brand New Day                -> TMDb 969681 (1.00)
+2026-10-26 09:22:26,278 INFO Zugeordnet: Street Fighter                           -> TMDb 1153576 (1.00)
+2026-10-26 09:22:26,418 INFO Zugeordnet: The Evil Dead                            -> TMDb 764 (0.85)
+2026-10-26 09:22:26,493 INFO Zugeordnet: The Exorcist                             -> TMDb 9552 (1.00)
+2026-10-26 09:22:26,586 INFO Zugeordnet: The Nightmare Before Christmas           -> TMDb 9479 (1.00)
+2026-10-26 09:22:26,668 INFO Zugeordnet: The Odyssey                              -> TMDb 1368337 (1.00)
+2026-10-26 09:22:26,743 INFO Zugeordnet: The Sheep Detectives                     -> TMDb 1301421 (1.00)
+2026-10-26 09:22:27,256 INFO Zugeordnet: The Shining                              -> TMDb 694 (1.00)
+2026-10-26 09:22:27,342 INFO Zugeordnet: Tous à table                             -> TMDb 753529 (1.00)
+2026-10-26 09:22:27,424 INFO Zugeordnet: Toy Story 5                              -> TMDb 1084244 (1.00)
+2026-10-26 09:22:27,511 INFO Zugeordnet: Tre Ciotole                              -> TMDb 1433339 (1.00)
+2026-10-26 09:22:27,592 INFO Zugeordnet: Vaterland                                -> TMDb 1437696 (1.00)
+2026-10-26 09:22:27,668 INFO Zugeordnet: Verity                                   -> TMDb 1283515 (1.00)
+2026-10-26 09:22:27,748 INFO Zugeordnet: Wenn die Erinnerung verblasst            -> TMDb 1796579 (1.00)
+2026-10-26 09:22:27,828 INFO Zugeordnet: Whalefall                                -> TMDb 1255833 (1.00)
+2026-10-26 09:22:27,904 INFO Zugeordnet: Wild Horse Nine                          -> TMDb 891621 (1.00)
+2026-10-26 09:22:27,907 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 213 Vorstellungen, 52/53 Filme zugeordnet
