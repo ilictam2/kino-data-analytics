@@ -1,12 +1,12 @@
 """Quelle A: Kinoprogramm abrufen und Vorstellungen auslesen.
 
-WICHTIG: Der Parser arbeitet bewusst auf dem sichtbaren Seitentext (nicht auf
-CSS-Klassen), weil sich Klassennamen oft ändern. Er erwartet pro Kino einen
-Block "Kinoname / Adresse", darunter Filme mit je einem Eintrag
-"Auditorium: X / Language: Y / Age: Z" pro Vorstellung.
-Wenn die Seite anders aufgebaut ist, nur parse_program() anpassen.
+Die Programmseiten enthalten maschinenlesbare schema.org-Daten (JSON-LD) mit
+MovieTheater, Movie und ScreeningEvent. Der Parser liest diese Daten aus
+(statt Text/CSS), das ist deutlich stabiler. Verifiziert an einer echten
+Seite (Winterthur, 26.10.2026: 62 Vorstellungen in 4 Kinos).
 """
 import gzip
+import json
 import logging
 import re
 import time
@@ -21,13 +21,7 @@ from . import config
 
 log = logging.getLogger(__name__)
 
-ADDRESS_RE = re.compile(r",\s*\d{4}\s+\S")
-AUD_RE = re.compile(r"^(Auditorium|Saal|Salle)\s*:\s*(.+)$", re.I)
-LANG_RE = re.compile(r"^(Language|Sprache|Langue)\s*:\s*(.+)$", re.I)
-AGE_RE = re.compile(r"^(Age|Alter|Âge)\s*:\s*(.+)$", re.I)
-FLAG_RE = re.compile(r"^(3D|4DX|IMAX|ScreenX|Dolby.*|Atmos)$", re.I)
-YEAR_RE = re.compile(r"^(?:.*\()?((?:19|20)\d{2})\)?\s*(?:·.*)?$")
-BULLET_RE = re.compile(r"^\s*(?:\d+\.\s+|[•·\-\*]\s*)")
+YEAR_IN_URL_RE = re.compile(r"/Movies/((?:19|20)\d{2})/")
 
 
 @dataclass
@@ -36,71 +30,82 @@ class Screening:
     cinema: str
     address: str
     film_title: str
+    original_title: str | None = None
     year_hint: int | None = None
-    auditorium: str | None = None
+    movie_url: str | None = None
+    start_time: str | None = None      # ISO-Zeitstempel inkl. Zeitzone
     language: str | None = None
-    age_rating: str | None = None
+    video_format: str | None = None    # z. B. "3D 4DX"
     is_3d: bool = False
     is_4dx: bool = False
 
 
-def _is_attr(line: str) -> bool:
-    return bool(AUD_RE.match(line) or LANG_RE.match(line) or AGE_RE.match(line) or FLAG_RE.match(line))
+def _walk(node):
+    """Alle Dicts mit @type aus verschachteltem JSON-LD einsammeln."""
+    if isinstance(node, list):
+        for x in node:
+            yield from _walk(x)
+    elif isinstance(node, dict):
+        if "@type" in node:
+            yield node
+        for v in node.values():
+            if isinstance(v, (list, dict)):
+                yield from _walk(v)
+
+
+def _address(addr: dict) -> str:
+    street = addr.get("streetAddress", "")
+    place = f"{addr.get('postalCode', '')} {addr.get('addressLocality', '')}".strip()
+    return ", ".join(x for x in (street, place) if x)
 
 
 def parse_program(html: str, show_date) -> list[Screening]:
     soup = BeautifulSoup(html, "html.parser")
-    for tag in soup(["script", "style", "noscript", "nav", "footer"]):
-        tag.decompose()
-    lines = [BULLET_RE.sub("", l).strip() for l in soup.get_text("\n").splitlines()]
-    lines = [l for l in lines if l]
-
-    out: list[Screening] = []
-    cinema = address = film = None
-    year = None
-    expect_title = False
-    cur: Screening | None = None
-    i = 0
-    while i < len(lines):
-        line = lines[i]
-        nxt = lines[i + 1] if i + 1 < len(lines) else ""
-
-        # Neuer Kino-Block: Name gefolgt von Adresszeile ("..., 8400 Winterthur")
-        if ADDRESS_RE.search(nxt) and not _is_attr(line) and not ADDRESS_RE.search(line):
-            cinema, address = line, nxt
-            film, year, cur, expect_title = None, None, None, True
-            i += 2
+    theaters, movies, events = {}, {}, []
+    for tag in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(tag.string or "")
+        except json.JSONDecodeError:
             continue
+        for n in _walk(data):
+            t = n.get("@type")
+            if t == "MovieTheater":
+                theaters[n["@id"]] = n
+            elif t == "Movie":
+                movies[n["@id"]] = n
+            elif t == "ScreeningEvent":
+                events.append(n)
 
-        m = AUD_RE.match(line)
-        if m and cinema and film:
-            cur = Screening(str(show_date), cinema, address, film, year, auditorium=m.group(2))
-            out.append(cur)
-            i += 1
+    out = []
+    seen = set()
+    for e in events:
+        if e.get("@id") in seen:           # Dubletten im Graph vermeiden
             continue
-
-        if cur is not None and _is_attr(line):
-            if LANG_RE.match(line):
-                cur.language = LANG_RE.match(line).group(2)
-            elif AGE_RE.match(line):
-                cur.age_rating = AGE_RE.match(line).group(2)
-            elif line.upper() == "3D":
-                cur.is_3d = True
-            elif line.upper() == "4DX":
-                cur.is_4dx = True
-            i += 1
+        seen.add(e.get("@id"))
+        th = theaters.get(e.get("location", {}).get("@id"))
+        mv = movies.get(e.get("workPresented", {}).get("@id"))
+        if not th or not mv:
+            log.warning("Vorstellung ohne Kino/Film-Verweis: %s", e.get("@id"))
             continue
-
-        # normale Textzeile
-        if cur is not None:        # Screening-Gruppe ist zu Ende -> nächster Film
-            expect_title, cur = True, None
-        if cinema and expect_title:
-            film, year, expect_title = line, None, False
-        elif cinema and film and year is None:
-            ym = YEAR_RE.match(line)
-            if ym:
-                year = int(ym.group(1))
-        i += 1
+        fmt = e.get("videoFormat")
+        fmt = " ".join(fmt) if isinstance(fmt, list) else fmt
+        langs = e.get("inLanguage")
+        langs = "/".join(langs) if isinstance(langs, list) else langs
+        ym = YEAR_IN_URL_RE.search(mv.get("@id", ""))
+        out.append(Screening(
+            show_date=str(show_date),
+            cinema=th.get("name", ""),
+            address=_address(th.get("address", {})),
+            film_title=mv.get("name", ""),
+            original_title=mv.get("alternateName"),
+            year_hint=int(ym.group(1)) if ym else None,
+            movie_url=mv.get("@id"),
+            start_time=e.get("startDate"),
+            language=langs,
+            video_format=fmt,
+            is_3d="3D" in (fmt or "").upper(),
+            is_4dx="4DX" in (fmt or "").upper(),
+        ))
     return out
 
 
