@@ -78,3 +78,17 @@
 2026-10-26 09:22:27,828 INFO Zugeordnet: Whalefall                                -> TMDb 1255833 (1.00)
 2026-10-26 09:22:27,904 INFO Zugeordnet: Wild Horse Nine                          -> TMDb 891621 (1.00)
 2026-10-26 09:22:27,907 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 213 Vorstellungen, 52/53 Filme zugeordnet
+2026-10-27 07:19:51,956 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-YjyR6TCodTx
+2026-10-27 07:19:51,960 INFO Winterthur 2026-10-27: 57 Vorstellungen
+2026-10-27 07:19:55,523 INFO Winterthur 2026-10-28: 67 Vorstellungen
+2026-10-27 07:19:59,064 INFO Winterthur 2026-10-29: 61 Vorstellungen
+2026-10-27 07:20:02,596 INFO Winterthur 2026-10-30: 62 Vorstellungen
+2026-10-27 07:20:06,132 INFO Winterthur 2026-10-31: 69 Vorstellungen
+2026-10-27 07:20:09,687 INFO Winterthur 2026-11-01: 78 Vorstellungen
+2026-10-27 07:20:13,206 INFO Winterthur 2026-11-02: 43 Vorstellungen
+2026-10-27 07:20:16,726 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-WhB5FOXpdVa
+2026-10-27 07:20:16,729 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-10-27 07:20:20,106 WARNING NICHT zugeordnet: Bts World Tour 'arirang' in São Paulo: Live Viewing (bester Score 0.00)
+2026-10-27 07:20:20,286 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-10-27 07:20:20,453 INFO Zugeordnet: Queen at Sea                             -> TMDb 1021848 (1.00)
+2026-10-27 07:20:20,457 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 479 Vorstellungen, 53/55 Filme zugeordnet
