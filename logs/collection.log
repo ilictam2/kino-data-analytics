@@ -92,3 +92,16 @@
 2026-10-27 07:20:20,286 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-10-27 07:20:20,453 INFO Zugeordnet: Queen at Sea                             -> TMDb 1021848 (1.00)
 2026-10-27 07:20:20,457 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 479 Vorstellungen, 53/55 Filme zugeordnet
+2026-10-27 09:53:32,422 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-YjyR6TCodTx
+2026-10-27 09:53:32,428 INFO Winterthur 2026-10-27: 57 Vorstellungen
+2026-10-27 09:53:35,853 INFO Winterthur 2026-10-28: 67 Vorstellungen
+2026-10-27 09:53:39,573 INFO Winterthur 2026-10-29: 61 Vorstellungen
+2026-10-27 09:53:43,316 INFO Winterthur 2026-10-30: 62 Vorstellungen
+2026-10-27 09:53:46,745 INFO Winterthur 2026-10-31: 69 Vorstellungen
+2026-10-27 09:53:50,175 INFO Winterthur 2026-11-01: 78 Vorstellungen
+2026-10-27 09:53:53,563 INFO Winterthur 2026-11-02: 43 Vorstellungen
+2026-10-27 09:53:56,975 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-WhB5FOXpdVa
+2026-10-27 09:53:56,978 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-10-27 09:54:00,287 WARNING NICHT zugeordnet: Bts World Tour 'arirang' in São Paulo: Live Viewing (bester Score 0.00)
+2026-10-27 09:54:00,389 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-10-27 09:54:00,392 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 479 Vorstellungen, 53/55 Filme zugeordnet
