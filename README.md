@@ -18,3 +18,9 @@ Für die Regression pro Film am besten nur Zeilen mit `show_date = scrape_date` 
 
 ## Quellenangabe
 Filmdaten: This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## Auswertung im Notebook
+    git pull                                   # neueste Daten holen
+    pip install -r requirements-analysis.txt
+    jupyter notebook notebooks/01_eda_modeling.ipynb
+(Alternativ in VS Code oder einem Codespace öffnen.)
