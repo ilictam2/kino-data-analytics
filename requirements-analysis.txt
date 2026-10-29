@@ -1,0 +1,9 @@
+# Für die Auswertung im Notebook (nicht für die tägliche Datenerhebung nötig)
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+statsmodels
+jupyter
