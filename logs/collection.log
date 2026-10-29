@@ -118,3 +118,16 @@
 2026-10-28 10:40:24,065 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-10-28 10:40:24,266 INFO Zugeordnet: Rammstein: Live in Mexico City           -> TMDb 1753205 (1.00)
 2026-10-28 10:40:24,269 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 468 Vorstellungen, 54/56 Filme zugeordnet
+2026-10-29 10:57:32,833 INFO Winterthur 2026-10-29: 61 Vorstellungen
+2026-10-29 10:57:36,428 INFO Winterthur 2026-10-30: 62 Vorstellungen
+2026-10-29 10:57:40,034 INFO Winterthur 2026-10-31: 66 Vorstellungen
+2026-10-29 10:57:43,638 INFO Winterthur 2026-11-01: 78 Vorstellungen
+2026-10-29 10:57:47,206 INFO Winterthur 2026-11-02: 43 Vorstellungen
+2026-10-29 10:57:50,766 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-WhB5FOXpdVa
+2026-10-29 10:57:50,769 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-10-29 10:57:54,331 INFO Winterthur 2026-11-04: 46 Vorstellungen
+2026-10-29 10:57:57,820 INFO Winterthur 2026-11-05: 1 Vorstellungen
+2026-10-29 10:58:01,211 WARNING NICHT zugeordnet: Bts World Tour 'arirang' in São Paulo: Live Viewing (bester Score 0.00)
+2026-10-29 10:58:01,409 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-10-29 10:58:01,570 INFO Zugeordnet: V for Vendetta                           -> TMDb 752 (1.00)
+2026-10-29 10:58:01,572 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 399 Vorstellungen, 55/57 Filme zugeordnet
