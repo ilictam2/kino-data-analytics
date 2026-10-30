@@ -131,3 +131,16 @@
 2026-10-29 10:58:01,409 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-10-29 10:58:01,570 INFO Zugeordnet: V for Vendetta                           -> TMDb 752 (1.00)
 2026-10-29 10:58:01,572 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 399 Vorstellungen, 55/57 Filme zugeordnet
+2026-10-30 10:55:24,063 INFO Winterthur 2026-10-30: 62 Vorstellungen
+2026-10-30 10:55:27,513 INFO Winterthur 2026-10-31: 69 Vorstellungen
+2026-10-30 10:55:30,998 INFO Winterthur 2026-11-01: 78 Vorstellungen
+2026-10-30 10:55:34,440 INFO Winterthur 2026-11-02: 43 Vorstellungen
+2026-10-30 10:55:37,904 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-HUu7ByDJg0z
+2026-10-30 10:55:37,906 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-10-30 10:55:41,367 INFO Winterthur 2026-11-04: 46 Vorstellungen
+2026-10-30 10:55:44,781 INFO Winterthur 2026-11-05: 1 Vorstellungen
+2026-10-30 10:55:48,164 WARNING 0 Vorstellungen gefunden für Winterthur 2026-11-06 – Seitenstruktur geändert?
+2026-10-30 10:55:48,164 INFO Winterthur 2026-11-06: 0 Vorstellungen
+2026-10-30 10:55:51,437 INFO Zugeordnet: Bts World Tour 'arirang' in São Paulo: Live Viewing -> TMDb 1770234 (0.94)
+2026-10-30 10:55:51,560 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-10-30 10:55:51,562 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 341 Vorstellungen, 56/57 Filme zugeordnet
