@@ -144,3 +144,16 @@
 2026-10-30 10:55:51,437 INFO Zugeordnet: Bts World Tour 'arirang' in São Paulo: Live Viewing -> TMDb 1770234 (0.94)
 2026-10-30 10:55:51,560 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-10-30 10:55:51,562 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 341 Vorstellungen, 56/57 Filme zugeordnet
+2026-10-31 10:27:58,029 INFO Winterthur 2026-10-31: 69 Vorstellungen
+2026-10-31 10:28:01,482 INFO Winterthur 2026-11-01: 78 Vorstellungen
+2026-10-31 10:28:04,908 INFO Winterthur 2026-11-02: 43 Vorstellungen
+2026-10-31 10:28:08,442 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-HUu7ByDJg0z
+2026-10-31 10:28:08,447 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-10-31 10:28:11,851 INFO Winterthur 2026-11-04: 46 Vorstellungen
+2026-10-31 10:28:15,218 INFO Winterthur 2026-11-05: 1 Vorstellungen
+2026-10-31 10:28:18,592 WARNING 0 Vorstellungen gefunden für Winterthur 2026-11-06 – Seitenstruktur geändert?
+2026-10-31 10:28:18,592 INFO Winterthur 2026-11-06: 0 Vorstellungen
+2026-10-31 10:28:21,979 INFO Winterthur 2026-11-07: 2 Vorstellungen
+2026-10-31 10:28:25,286 INFO Zugeordnet: Kill Your Darlings                       -> TMDb 1451543 (1.00)
+2026-10-31 10:28:25,422 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-10-31 10:28:25,424 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 281 Vorstellungen, 57/58 Filme zugeordnet
