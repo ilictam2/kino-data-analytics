@@ -157,3 +157,16 @@
 2026-10-31 10:28:25,286 INFO Zugeordnet: Kill Your Darlings                       -> TMDb 1451543 (1.00)
 2026-10-31 10:28:25,422 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-10-31 10:28:25,424 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 281 Vorstellungen, 57/58 Filme zugeordnet
+2026-11-01 11:22:07,599 INFO Winterthur 2026-11-01: 71 Vorstellungen
+2026-11-01 11:22:10,999 INFO Winterthur 2026-11-02: 43 Vorstellungen
+2026-11-01 11:22:14,402 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-HUu7ByDJg0z
+2026-11-01 11:22:14,404 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-11-01 11:22:17,837 INFO Winterthur 2026-11-04: 46 Vorstellungen
+2026-11-01 11:22:21,196 INFO Winterthur 2026-11-05: 1 Vorstellungen
+2026-11-01 11:22:24,552 WARNING 0 Vorstellungen gefunden für Winterthur 2026-11-06 – Seitenstruktur geändert?
+2026-11-01 11:22:24,553 INFO Winterthur 2026-11-06: 0 Vorstellungen
+2026-11-01 11:22:27,941 INFO Winterthur 2026-11-07: 2 Vorstellungen
+2026-11-01 11:22:31,329 INFO Winterthur 2026-11-08: 1 Vorstellungen
+2026-11-01 11:22:34,535 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-01 11:22:34,629 INFO Zugeordnet: À côté                                   -> TMDb 428579 (1.00)
+2026-11-01 11:22:34,632 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 206 Vorstellungen, 58/59 Filme zugeordnet
