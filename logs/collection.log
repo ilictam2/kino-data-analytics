@@ -183,3 +183,22 @@
 2026-11-02 12:37:33,637 INFO Zugeordnet: Gruppo di famiglia in un interno         -> TMDb 56142 (1.00)
 2026-11-02 12:37:33,747 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-02 12:37:36,448 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 137 Vorstellungen, 59/60 Filme zugeordnet
+2026-11-03 12:02:51,249 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-HUu7ByDJg0z
+2026-11-03 12:02:51,253 INFO Winterthur 2026-11-03: 42 Vorstellungen
+2026-11-03 12:02:54,780 INFO Winterthur 2026-11-04: 46 Vorstellungen
+2026-11-03 12:02:58,293 INFO Winterthur 2026-11-05: 41 Vorstellungen
+2026-11-03 12:03:01,802 INFO Winterthur 2026-11-06: 41 Vorstellungen
+2026-11-03 12:03:05,334 INFO Winterthur 2026-11-07: 43 Vorstellungen
+2026-11-03 12:03:08,853 INFO Winterthur 2026-11-08: 43 Vorstellungen
+2026-11-03 12:03:12,368 INFO Winterthur 2026-11-09: 43 Vorstellungen
+2026-11-03 12:03:15,900 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-KBVaLYfNLe5
+2026-11-03 12:03:15,902 INFO Winterthur 2026-11-10: 60 Vorstellungen
+2026-11-03 12:03:19,146 INFO Zugeordnet: A Talent for Murder                      -> TMDb 1084409 (1.00)
+2026-11-03 12:03:19,425 INFO Zugeordnet: Curly Burly - Krølle Bølle               -> TMDb 1583409 (0.77)
+2026-11-03 12:03:19,650 INFO Zugeordnet: From Inside Out - The Architecture of Peter Zumthor -> TMDb 1355885 (1.00)
+2026-11-03 12:03:19,821 INFO Zugeordnet: Geister                                  -> TMDb 1447206 (1.00)
+2026-11-03 12:03:19,996 INFO Zugeordnet: Godzilla Minus Zero                      -> TMDb 1381071 (1.00)
+2026-11-03 12:03:20,184 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-03 12:03:20,351 INFO Zugeordnet: Ramayana: Rise of a Legend               -> TMDb 656908 (1.00)
+2026-11-03 12:03:20,527 INFO Zugeordnet: Wildwood                                 -> TMDb 791523 (1.00)
+2026-11-03 12:03:20,617 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 359 Vorstellungen, 66/67 Filme zugeordnet
