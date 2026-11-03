@@ -21,8 +21,7 @@ Filmdaten: This product uses the TMDB API but is not endorsed or certified by TM
 
 ## Auswertung im Notebook
     git pull                                   # neueste Daten holen
-    pip install -r requirements-analysis.txt
-    jupyter notebook notebooks/01_eda_modeling.ipynb
+
 (Alternativ in VS Code oder einem Codespace öffnen.)
 
 ## Was das Notebook aktuell macht
