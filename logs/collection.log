@@ -202,3 +202,15 @@
 2026-11-03 12:03:20,351 INFO Zugeordnet: Ramayana: Rise of a Legend               -> TMDb 656908 (1.00)
 2026-11-03 12:03:20,527 INFO Zugeordnet: Wildwood                                 -> TMDb 791523 (1.00)
 2026-11-03 12:03:20,617 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 359 Vorstellungen, 66/67 Filme zugeordnet
+2026-11-04 12:17:43,545 INFO Winterthur 2026-11-04: 40 Vorstellungen
+2026-11-04 12:17:47,059 INFO Winterthur 2026-11-05: 41 Vorstellungen
+2026-11-04 12:17:50,550 INFO Winterthur 2026-11-06: 41 Vorstellungen
+2026-11-04 12:17:54,053 INFO Winterthur 2026-11-07: 43 Vorstellungen
+2026-11-04 12:17:57,554 INFO Winterthur 2026-11-08: 43 Vorstellungen
+2026-11-04 12:18:01,038 INFO Winterthur 2026-11-09: 43 Vorstellungen
+2026-11-04 12:18:04,552 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-KBVaLYfNLe5
+2026-11-04 12:18:04,556 INFO Winterthur 2026-11-10: 60 Vorstellungen
+2026-11-04 12:18:08,067 INFO Winterthur 2026-11-11: 64 Vorstellungen
+2026-11-04 12:18:11,367 INFO Zugeordnet: Christine                                -> TMDb 8769 (1.00)
+2026-11-04 12:18:11,568 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-04 12:18:11,658 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 375 Vorstellungen, 67/68 Filme zugeordnet
