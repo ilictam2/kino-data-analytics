@@ -228,3 +228,14 @@
 2026-11-05 12:31:38,738 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-05 12:31:38,775 INFO Zugeordnet: Orwell: 2+2=5                            -> TMDb 1098534 (1.00)
 2026-11-05 12:31:38,790 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 343 Vorstellungen, 70/71 Filme zugeordnet
+2026-11-06 12:15:04,326 INFO Winterthur 2026-11-06: 41 Vorstellungen
+2026-11-06 12:15:07,736 INFO Winterthur 2026-11-07: 46 Vorstellungen
+2026-11-06 12:15:11,207 INFO Winterthur 2026-11-08: 46 Vorstellungen
+2026-11-06 12:15:14,597 INFO Winterthur 2026-11-09: 43 Vorstellungen
+2026-11-06 12:15:18,065 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-KBVaLYfNLe5
+2026-11-06 12:15:18,069 INFO Winterthur 2026-11-10: 60 Vorstellungen
+2026-11-06 12:15:21,514 INFO Winterthur 2026-11-11: 64 Vorstellungen
+2026-11-06 12:15:24,996 INFO Winterthur 2026-11-12: 2 Vorstellungen
+2026-11-06 12:15:28,354 INFO Winterthur 2026-11-13: 4 Vorstellungen
+2026-11-06 12:15:31,637 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-06 12:15:31,703 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 306 Vorstellungen, 70/71 Filme zugeordnet
