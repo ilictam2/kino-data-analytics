@@ -239,3 +239,17 @@
 2026-11-06 12:15:28,354 INFO Winterthur 2026-11-13: 4 Vorstellungen
 2026-11-06 12:15:31,637 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-06 12:15:31,703 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 306 Vorstellungen, 70/71 Filme zugeordnet
+2026-11-07 11:10:16,021 INFO Winterthur 2026-11-07: 46 Vorstellungen
+2026-11-07 11:10:19,535 INFO Winterthur 2026-11-08: 46 Vorstellungen
+2026-11-07 11:10:23,049 INFO Winterthur 2026-11-09: 43 Vorstellungen
+2026-11-07 11:10:26,653 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-KBVaLYfNLe5
+2026-11-07 11:10:26,655 INFO Winterthur 2026-11-10: 60 Vorstellungen
+2026-11-07 11:10:30,223 INFO Winterthur 2026-11-11: 64 Vorstellungen
+2026-11-07 11:10:33,700 INFO Winterthur 2026-11-12: 2 Vorstellungen
+2026-11-07 11:10:37,174 INFO Winterthur 2026-11-13: 4 Vorstellungen
+2026-11-07 11:10:40,647 INFO Winterthur 2026-11-14: 6 Vorstellungen
+2026-11-07 11:10:43,857 INFO Zugeordnet: Der Regenbogenfisch                      -> TMDb 1625344 (1.00)
+2026-11-07 11:10:43,996 INFO Zugeordnet: La vita da grandi                        -> TMDb 1421309 (1.00)
+2026-11-07 11:10:44,156 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-07 11:10:44,305 INFO Zugeordnet: Pumuckl und das grosse Missverständnis   -> TMDb 1290937 (1.00)
+2026-11-07 11:10:44,380 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 271 Vorstellungen, 73/74 Filme zugeordnet
