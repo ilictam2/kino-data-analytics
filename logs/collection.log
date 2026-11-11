@@ -298,3 +298,16 @@
 2026-11-10 12:46:08,883 INFO Zugeordnet: Santa's Workshop - Julenissens verksted  -> TMDb 1578318 (0.80)
 2026-11-10 12:46:09,203 INFO Zugeordnet: The Hunger Games: Sunrise on the Reaping -> TMDb 1300968 (1.00)
 2026-11-10 12:46:09,440 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 504 Vorstellungen, 80/83 Filme zugeordnet
+2026-11-11 11:57:19,952 INFO Winterthur 2026-11-11: 64 Vorstellungen
+2026-11-11 11:57:23,446 INFO Winterthur 2026-11-12: 59 Vorstellungen
+2026-11-11 11:57:26,932 INFO Winterthur 2026-11-13: 61 Vorstellungen
+2026-11-11 11:57:30,819 INFO Winterthur 2026-11-14: 69 Vorstellungen
+2026-11-11 11:57:34,304 INFO Winterthur 2026-11-15: 75 Vorstellungen
+2026-11-11 11:57:38,134 INFO Winterthur 2026-11-16: 59 Vorstellungen
+2026-11-11 11:57:41,631 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-7a024NIuStC
+2026-11-11 11:57:41,774 INFO Winterthur 2026-11-17: 58 Vorstellungen
+2026-11-11 11:57:45,585 INFO Winterthur 2026-11-18: 63 Vorstellungen
+2026-11-11 11:57:48,807 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-11 11:57:49,047 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-11 11:57:49,258 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-11 11:57:49,260 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 508 Vorstellungen, 80/83 Filme zugeordnet
