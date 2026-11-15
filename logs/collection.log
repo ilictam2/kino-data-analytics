@@ -366,3 +366,18 @@
 2026-11-14 14:06:36,262 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
 2026-11-14 14:06:36,300 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-14 14:06:36,302 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 318 Vorstellungen, 84/87 Filme zugeordnet
+2026-11-15 12:02:20,787 INFO Winterthur 2026-11-15: 65 Vorstellungen
+2026-11-15 12:02:24,295 INFO Winterthur 2026-11-16: 59 Vorstellungen
+2026-11-15 12:02:28,093 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Cameo/#screening-7a024NIuStC
+2026-11-15 12:02:28,095 INFO Winterthur 2026-11-17: 58 Vorstellungen
+2026-11-15 12:02:31,609 INFO Winterthur 2026-11-18: 63 Vorstellungen
+2026-11-15 12:02:35,060 INFO Winterthur 2026-11-19: 3 Vorstellungen
+2026-11-15 12:02:38,496 INFO Winterthur 2026-11-20: 5 Vorstellungen
+2026-11-15 12:02:41,963 INFO Winterthur 2026-11-21: 4 Vorstellungen
+2026-11-15 12:02:45,409 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Nische/#screening-FDe8fuBOa0r
+2026-11-15 12:02:45,410 INFO Winterthur 2026-11-22: 2 Vorstellungen
+2026-11-15 12:02:48,604 INFO Zugeordnet: A Fish Called Wanda                      -> TMDb 623 (1.00)
+2026-11-15 12:02:48,782 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-15 12:02:48,959 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-15 12:02:49,135 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-15 12:02:49,225 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 259 Vorstellungen, 85/88 Filme zugeordnet
