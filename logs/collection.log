@@ -411,3 +411,18 @@
 2026-11-17 13:37:47,447 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
 2026-11-17 13:37:47,474 INFO Zugeordnet: The Only Living Pickpocket in New York   -> TMDb 1458099 (1.00)
 2026-11-17 13:37:51,052 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 492 Vorstellungen, 86/90 Filme zugeordnet
+2026-11-18 13:11:58,600 INFO Winterthur 2026-11-18: 53 Vorstellungen
+2026-11-18 13:12:02,224 INFO Winterthur 2026-11-19: 60 Vorstellungen
+2026-11-18 13:12:05,835 INFO Winterthur 2026-11-20: 60 Vorstellungen
+2026-11-18 13:12:09,319 INFO Winterthur 2026-11-21: 70 Vorstellungen
+2026-11-18 13:12:12,816 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Nische/#screening-FDe8fuBOa0r
+2026-11-18 13:12:13,007 INFO Winterthur 2026-11-22: 71 Vorstellungen
+2026-11-18 13:12:16,573 INFO Winterthur 2026-11-23: 59 Vorstellungen
+2026-11-18 13:12:20,057 INFO Winterthur 2026-11-24: 59 Vorstellungen
+2026-11-18 13:12:23,543 INFO Winterthur 2026-11-25: 63 Vorstellungen
+2026-11-18 13:12:26,798 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-18 13:12:27,014 INFO Zugeordnet: Focker-In-Law                            -> TMDb 1400336 (1.00)
+2026-11-18 13:12:27,433 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-18 13:12:27,720 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-18 13:12:27,979 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
+2026-11-18 13:12:27,981 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 495 Vorstellungen, 87/91 Filme zugeordnet
