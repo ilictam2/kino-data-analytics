@@ -426,3 +426,19 @@
 2026-11-18 13:12:27,720 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-18 13:12:27,979 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
 2026-11-18 13:12:27,981 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 495 Vorstellungen, 87/91 Filme zugeordnet
+2026-11-19 13:28:51,977 INFO Winterthur 2026-11-19: 50 Vorstellungen
+2026-11-19 13:28:55,363 INFO Winterthur 2026-11-20: 60 Vorstellungen
+2026-11-19 13:28:58,767 INFO Winterthur 2026-11-21: 70 Vorstellungen
+2026-11-19 13:29:02,170 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Nische/#screening-FDe8fuBOa0r
+2026-11-19 13:29:02,173 INFO Winterthur 2026-11-22: 71 Vorstellungen
+2026-11-19 13:29:05,561 INFO Winterthur 2026-11-23: 59 Vorstellungen
+2026-11-19 13:29:08,952 INFO Winterthur 2026-11-24: 59 Vorstellungen
+2026-11-19 13:29:12,348 INFO Winterthur 2026-11-25: 63 Vorstellungen
+2026-11-19 13:29:15,679 INFO Winterthur 2026-11-26: 2 Vorstellungen
+2026-11-19 13:29:18,928 INFO Zugeordnet: Congo Boy                                -> TMDb 1666683 (1.00)
+2026-11-19 13:29:18,964 INFO Zugeordnet: Enjoy Your Stay                          -> TMDb 1616187 (1.00)
+2026-11-19 13:29:18,994 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-19 13:29:19,045 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-19 13:29:19,089 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-19 13:29:19,140 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
+2026-11-19 13:29:19,241 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 434 Vorstellungen, 89/93 Filme zugeordnet
