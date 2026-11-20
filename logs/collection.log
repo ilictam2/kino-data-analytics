@@ -442,3 +442,18 @@
 2026-11-19 13:29:19,089 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-19 13:29:19,140 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
 2026-11-19 13:29:19,241 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 434 Vorstellungen, 89/93 Filme zugeordnet
+2026-11-20 13:10:01,494 INFO Winterthur 2026-11-20: 54 Vorstellungen
+2026-11-20 13:10:04,980 INFO Winterthur 2026-11-21: 70 Vorstellungen
+2026-11-20 13:10:08,423 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Nische/#screening-FDe8fuBOa0r
+2026-11-20 13:10:08,426 INFO Winterthur 2026-11-22: 71 Vorstellungen
+2026-11-20 13:10:11,907 INFO Winterthur 2026-11-23: 59 Vorstellungen
+2026-11-20 13:10:15,386 INFO Winterthur 2026-11-24: 59 Vorstellungen
+2026-11-20 13:10:18,846 INFO Winterthur 2026-11-25: 63 Vorstellungen
+2026-11-20 13:10:22,233 INFO Winterthur 2026-11-26: 2 Vorstellungen
+2026-11-20 13:10:25,619 INFO Winterthur 2026-11-27: 5 Vorstellungen
+2026-11-20 13:10:28,800 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-20 13:10:28,893 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-20 13:10:28,988 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-20 13:10:29,093 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
+2026-11-20 13:10:29,175 INFO Zugeordnet: You Can See Everything                   -> TMDb 1765072 (1.00)
+2026-11-20 13:10:29,262 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 383 Vorstellungen, 90/94 Filme zugeordnet
