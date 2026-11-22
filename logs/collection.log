@@ -471,3 +471,19 @@
 2026-11-21 12:48:48,490 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
 2026-11-21 12:48:48,591 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
 2026-11-21 12:48:48,746 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 320 Vorstellungen, 90/94 Filme zugeordnet
+2026-11-22 12:41:25,150 WARNING Vorstellung ohne Kino/Film-Verweis: https://outnow.ch/en/Cinema-schedules/Winterthur/Nische/#screening-FDe8fuBOa0r
+2026-11-22 12:41:25,153 INFO Winterthur 2026-11-22: 53 Vorstellungen
+2026-11-22 12:41:28,634 INFO Winterthur 2026-11-23: 59 Vorstellungen
+2026-11-22 12:41:32,139 INFO Winterthur 2026-11-24: 59 Vorstellungen
+2026-11-22 12:41:35,646 INFO Winterthur 2026-11-25: 63 Vorstellungen
+2026-11-22 12:41:39,076 INFO Winterthur 2026-11-26: 2 Vorstellungen
+2026-11-22 12:41:42,506 INFO Winterthur 2026-11-27: 5 Vorstellungen
+2026-11-22 12:41:45,926 INFO Winterthur 2026-11-28: 3 Vorstellungen
+2026-11-22 12:41:49,354 INFO Winterthur 2026-11-29: 3 Vorstellungen
+2026-11-22 12:41:52,563 INFO Zugeordnet: Der Läufer                               -> TMDb 546546 (1.00)
+2026-11-22 12:41:52,738 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-22 12:41:52,936 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-22 12:41:53,126 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-22 12:41:53,344 INFO Zugeordnet: National Lampoon's Christmas Vacation    -> TMDb 5825 (1.00)
+2026-11-22 12:41:53,539 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
+2026-11-22 12:41:53,828 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 247 Vorstellungen, 92/96 Filme zugeordnet
