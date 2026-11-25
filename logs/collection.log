@@ -519,3 +519,17 @@
 2026-11-24 14:59:16,738 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
 2026-11-24 14:59:16,974 INFO Zugeordnet: Un weekend artificiale                   -> TMDb 1723882 (1.00)
 2026-11-24 14:59:23,423 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 442 Vorstellungen, 98/102 Filme zugeordnet
+2026-11-25 14:35:14,782 INFO Winterthur 2026-11-25: 27 Vorstellungen
+2026-11-25 14:35:18,226 INFO Winterthur 2026-11-26: 60 Vorstellungen
+2026-11-25 14:35:21,650 INFO Winterthur 2026-11-27: 61 Vorstellungen
+2026-11-25 14:35:25,106 INFO Winterthur 2026-11-28: 65 Vorstellungen
+2026-11-25 14:35:28,548 INFO Winterthur 2026-11-29: 73 Vorstellungen
+2026-11-25 14:35:32,003 INFO Winterthur 2026-11-30: 60 Vorstellungen
+2026-11-25 14:35:35,432 INFO Winterthur 2026-12-01: 20 Vorstellungen
+2026-11-25 14:35:38,859 INFO Winterthur 2026-12-02: 63 Vorstellungen
+2026-11-25 14:35:42,115 WARNING NICHT zugeordnet: Festive Fun with Peppa Cinema Experience (bester Score 0.00)
+2026-11-25 14:35:42,281 INFO Zugeordnet: Gabin                                    -> TMDb 1312310 (1.00)
+2026-11-25 14:35:42,413 WARNING NICHT zugeordnet: Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir (bester Score 0.00)
+2026-11-25 14:35:42,535 WARNING NICHT zugeordnet: Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor (bester Score 0.00)
+2026-11-25 14:35:42,716 WARNING NICHT zugeordnet: The Black Ball - La bola negra (bester Score 0.74)
+2026-11-25 14:35:42,775 INFO Fertig: 8 Seiten ok, 0 fehlgeschlagen, 429 Vorstellungen, 99/103 Filme zugeordnet
