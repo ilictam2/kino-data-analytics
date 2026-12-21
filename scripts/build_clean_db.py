@@ -27,7 +27,13 @@ MANUAL_MATCHES = {
     "Lieblingsmenschen - Die aussergewöhnliche Freundschaft von Agnes und Amir": 1185542,
     "Mumbo Jumbo - Da Mumbo Jumbo blev kæmpestor": 1218067,
     "The Black Ball - La bola negra": 1422041,
+    # Auto-Match falsch (gleichnamige Kurzfilme mit 10 Min. Laufzeit und 0 Stimmen), korrigiert anhand outnow.ch:
+    "Kill Your Darlings": 1140969,      # Schweizer Animations-Kurzfilm 2023 (Thirza Ingold), statt TMDb 1451543
+    "Blood Money": 1766421,             # albanischer Krimi 2026 (Enkelejd Lluca), statt TMDb 1688963
 }
+# TMDb-Daten der manuell gematchten Filme werden hier zwischengespeichert, damit das Skript
+# auch ohne API-Key reproduzierbar läuft (Datei wird beim ersten Lauf mit Key erzeugt/ergänzt).
+TMDB_CACHE = ROOT / "data" / "raw" / "tmdb_manual_cache.csv"
 KEY = ["cinema_id", "film_title", "start_time"]         # eindeutige Vorstellung
 # -------------------------------------------------------------------------------------
 
@@ -49,8 +55,7 @@ def fetch_movies_from_tmdb(ids):
 
     key = os.environ.get("TMDB_API_KEY")
     if not key:
-        sys.exit(f"Für diese TMDb-IDs fehlen Filmdaten in der Tabelle movies: {ids}\n"
-                 "Setze den Key und starte neu:  export TMDB_API_KEY=dein_key")
+        return pd.DataFrame()               # ohne Key: Filme bleiben "pending" (siehe Schritt 6b)
     headers, params = {}, {}
     if len(key) > 40:                       # langes Token = v4 Read Access Token
         headers["Authorization"] = f"Bearer {key}"
@@ -124,10 +129,27 @@ n_unm = shows.tmdb_id.isna().sum()
 log_step("06_match", "Vorstellungen mit TMDb-Match (vorher: gesamt, nachher: gematcht)", len(shows), len(shows) - n_unm)
 
 # 6b. Fehlende Filmdaten (z.B. manuell gematchte Filme) bei TMDb nachladen ------------------
+n_movies0 = len(movies)
 missing = sorted(set(fmap.tmdb_id.dropna().astype(int)) - set(movies.tmdb_id.astype(int)))
+cache = pd.read_csv(TMDB_CACHE) if TMDB_CACHE.exists() else pd.DataFrame(columns=movies.columns)
+from_cache = cache[cache.tmdb_id.isin(missing)]
+to_fetch = sorted(set(missing) - set(from_cache.tmdb_id.astype(int)))
+fetched = fetch_movies_from_tmdb(to_fetch) if to_fetch else pd.DataFrame()
+if len(fetched):
+    pd.concat([cache, fetched], ignore_index=True).to_csv(TMDB_CACHE, index=False)
+movies = pd.concat([movies, from_cache, fetched], ignore_index=True)
 if missing:
-    movies = pd.concat([movies, fetch_movies_from_tmdb(missing)], ignore_index=True)
-    log_step("06b_tmdb_fetch", f"fehlende TMDb-Filme nachgeladen (IDs: {missing})", len(movies) - len(missing), len(movies))
+    log_step("06b_tmdb_fetch", f"fehlende TMDb-Filme ergänzt (Cache: {len(from_cache)}, API: {len(fetched)})",
+             n_movies0, len(movies))
+pending = sorted(set(missing) - set(movies.tmdb_id.astype(int)))
+if pending:                                  # kein Key und nicht im Cache -> Titel vorerst ohne Match
+    titles = fmap.loc[fmap.tmdb_id.isin(pending), "film_title"].tolist()
+    print(f"WARNUNG: keine TMDb-Daten für {pending} {titles} -> vorerst ungematcht. "
+          "Mit export TMDB_API_KEY=... erneut ausführen.")
+    fmap.loc[fmap.tmdb_id.isin(pending), ["tmdb_id", "status", "match_source"]] = [np.nan, "unmatched", "pending_tmdb"]
+    shows.loc[shows.film_title.isin(titles), "tmdb_id"] = np.nan
+    log_step("06c_pending", f"Vorstellungen ohne TMDb-Daten (manueller Match ausstehend: {titles})",
+             len(shows) - shows.tmdb_id.isna().sum() + shows.film_title.isin(titles).sum(), len(shows) - shows.tmdb_id.isna().sum())
 
 # 7. TMDb-Daten bereinigen ---------------------------------------------------------------
 m = movies.copy()
@@ -135,8 +157,10 @@ m["runtime"] = m.runtime.replace(0, np.nan)                         # 0 = fehlen
 m.loc[m.vote_count == 0, "vote_average"] = np.nan                   # keine Stimmen = keine Bewertung
 m["release_date"] = pd.to_datetime(m.release_date, errors="coerce")
 m["age_days"] = (pd.Timestamp(WINDOW_START) - m.release_date).dt.days
+# Filmalter relativ zum Fensterbeginn (26.10.), TMDb-Hauptstarttermin (meist Welt-/US-Start, nicht CH-Start)
+# im_zeitfenster: Start nach dem 26.10. | neu: 0-30 Tage | laufend: 31-180 Tage | alt: > 180 Tage
 m["release_phase"] = pd.cut(m.age_days, [-10_000, -1, 30, 180, 100_000],
-                            labels=["vorpremiere", "neu", "laufend", "alt"]).astype(str)
+                            labels=["im_zeitfenster", "neu", "laufend", "alt"]).astype(str)
 m["is_recent"] = (m.age_days <= 30).astype(int)
 m["log_popularity"] = np.log1p(m.popularity)
 m["log_votes"] = np.log1p(m.vote_count)
